@@ -1,7 +1,7 @@
 const sortByDescendingFriendCount = (users) =>
   users.toSorted(
     (firstUser, secondUser) =>
-      secondUser.friends.length - firstUser.friends.length
+      secondUser.friends.length - firstUser.friends.length,
   );
 
 console.log(
@@ -41,7 +41,7 @@ console.log(
       friends: ["Goldie Gentry", "Briana Decker"],
       gender: "female",
     },
-  ])
+  ]),
 );
 // [
 //   {
